@@ -18,7 +18,8 @@ Sept 20, 2015
 		-In Europe, living spaces tend to be smaller (at least in cities).  As a result, the product will be smaller than that for the northeastern United States.  Europe uses different outlets, forcing the need for different power adapters for the devices.
 		-In Central Asia, the environment is quite rural with significantly less access to modern technology than in the previously cited regions.  As a result, the product will be designed in such a way to minimize cost to myself and therefore to the consumer market.  In addition, because of a scarcity of power, the devices will need to be energy-efficient.	
 	2. Materials and sensors
-		-In the northeastern United States, a plastic baseball bat with LEDs to switch between different modes.  The football and basketball will be similar to  a nerf ball.  This is a cautionary for kids to be safe while playing the game.  The sensors would be 3 LEDs showing which colors are for which games.  For example, orange will be for basketball, and yellow for American football.  Baseball will be blue.
+		-In the northeastern United States, a plastic baseball bat with LEDs to switch between different modes.  The football and basketball will be similar to a nerf ball.  This is a cautionary for kids to be safe while playing the game.  The sensors would be 3 LEDs showing which colors are for which games.  For example, orange will be for basketball, and yellow for American football.  Baseball will be blue.
+                -In addition, the game will have a gyroscope that will measure the angle of each motion.
 		-In both Europe and Central Asia, the materials and sensors will be the same as those in the northeastern United States.
 
 
