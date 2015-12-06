@@ -1,0 +1,1 @@
+1. https://github.com/TSalovaara/MTEC2280-tucker-salovaara/blob/master/ins%20and%20outs%20tucker%20salovaara.pdf
